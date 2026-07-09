@@ -1,0 +1,219 @@
+{
+  "advanced_mode": {
+    "name": "Modo Avanzado",
+    "description": "Muestra opciones tecnicas de personalizacion.",
+    "recommendation": "Dejalo apagado para usar DaniVex de forma simple.",
+    "risk": "Un valor avanzado incorrecto puede impedir que scrcpy inicie.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "video": {
+    "name": "Video",
+    "description": "Activa o desactiva el envio de imagen desde Android.",
+    "recommendation": "Desactivalo solo para Control sin video.",
+    "risk": "Sin video no veras la pantalla del movil.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "fps": {
+    "name": "FPS",
+    "description": "Cantidad maxima de cuadros por segundo.",
+    "recommendation": "30 para bajo consumo, 60 para jugar o transmitir.",
+    "risk": "Mas FPS puede aumentar consumo y temperatura.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "bitrate": {
+    "name": "Bitrate de video",
+    "description": "Calidad y peso del video enviado por scrcpy.",
+    "recommendation": "1M a 6M es estable para la mayoria.",
+    "risk": "Valores altos pueden aumentar latencia.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "max_size": {
+    "name": "Max-size",
+    "description": "Limita el tamano maximo del video.",
+    "recommendation": "720/960 para Legacy; 1280 o mas para Modern.",
+    "risk": "Resoluciones altas consumen mas CPU/GPU.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "video_codec": {
+    "name": "Codec video",
+    "description": "Codec usado por scrcpy para comprimir video.",
+    "recommendation": "Auto o H.264 para maxima compatibilidad.",
+    "risk": "H.265/AV1 dependen del dispositivo y del scrcpy usado.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "video_encoder": {
+    "name": "Encoder",
+    "description": "Encoder Android especifico para video.",
+    "recommendation": "Usa auto salvo que sepas el encoder exacto.",
+    "risk": "Un encoder incorrecto puede dejar pantalla negra.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "video_buffer": {
+    "name": "Buffer video",
+    "description": "Buffer en ms para suavidad o latencia.",
+    "recommendation": "Auto para estabilidad; 0 para baja latencia.",
+    "risk": "Buffer muy bajo puede causar tirones.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "audio": {
+    "name": "Audio",
+    "description": "Activa o desactiva audio de Android.",
+    "recommendation": "Activalo para streaming; desactivalo para control ligero.",
+    "risk": "Puede no estar disponible en algunos Android.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "audio_bitrate": {
+    "name": "Bitrate audio",
+    "description": "Calidad del audio enviado por scrcpy.",
+    "recommendation": "96K o 128K suele ser suficiente.",
+    "risk": "Valores altos pueden consumir mas ancho de banda.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "audio_codec": {
+    "name": "Codec audio",
+    "description": "Codec usado para audio.",
+    "recommendation": "Auto para compatibilidad.",
+    "risk": "No todos los codecs funcionan en todos los equipos.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "audio_buffer": {
+    "name": "Buffer audio",
+    "description": "Buffer de audio en ms.",
+    "recommendation": "Auto para estabilidad; 50 para baja latencia.",
+    "risk": "Buffer bajo puede provocar cortes.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "audio_duplicate": {
+    "name": "Duplicar audio",
+    "description": "Permite duplicar audio local si scrcpy lo soporta.",
+    "recommendation": "Usalo solo para streaming si lo necesitas.",
+    "risk": "Legacy puede ignorarlo.",
+    "compatibility": ["Modern"]
+  },
+  "fullscreen": {
+    "name": "Pantalla completa",
+    "description": "Abre scrcpy en pantalla completa.",
+    "recommendation": "Util para jugar con mando o teclado.",
+    "risk": "Puede incomodar si necesitas mover ventanas.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "resolution": {
+    "name": "Resolucion",
+    "description": "Nombre visual de la resolucion del perfil.",
+    "recommendation": "Hazla coincidir con max-size.",
+    "risk": "No fuerza una resolucion real si max-size no cambia.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "crop": {
+    "name": "Crop",
+    "description": "Recorta la imagen con formato ancho:alto:x:y.",
+    "recommendation": "Dejalo vacio salvo que conozcas el recorte.",
+    "risk": "Un crop incorrecto puede ocultar partes de la pantalla.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "dpi": {
+    "name": "DPI",
+    "description": "Ajuste avanzado de escala si scrcpy lo soporta.",
+    "recommendation": "Dejalo vacio en la mayoria de casos.",
+    "risk": "Puede ser ignorado por la version de scrcpy.",
+    "compatibility": ["Modern"]
+  },
+  "window_size": {
+    "name": "Tamano de ventana",
+    "description": "Ancho y alto inicial de la ventana scrcpy.",
+    "recommendation": "Dejalo vacio para auto.",
+    "risk": "Valores pequenos pueden dificultar el uso.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "keyboard": {
+    "name": "Teclado",
+    "description": "Modo para enviar teclado al dispositivo.",
+    "recommendation": "UHID para juegos; SDK para compatibilidad.",
+    "risk": "UHID puede requerir aceptar configuracion en Android.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "mouse": {
+    "name": "Mouse",
+    "description": "Modo para enviar mouse al dispositivo.",
+    "recommendation": "UHID para juegos; SDK para uso normal.",
+    "risk": "UHID captura el mouse hasta liberar con MOD.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "gamepad": {
+    "name": "Gamepad",
+    "description": "Modo de gamepad si la version de scrcpy lo soporta.",
+    "recommendation": "Auto o disabled para Legacy.",
+    "risk": "Legacy puede ignorar gamepad.",
+    "compatibility": ["Modern"]
+  },
+  "keep_active": {
+    "name": "Keep-active",
+    "description": "Mantiene el dispositivo despierto durante la sesion.",
+    "recommendation": "Util para sesiones largas.",
+    "risk": "Puede aumentar consumo de bateria.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "mod_key": {
+    "name": "Tecla MOD",
+    "description": "Tecla para atajos y liberar mouse capturado.",
+    "recommendation": "auto o lalt,lsuper funciona bien.",
+    "risk": "Una combinacion rara puede ser incomoda.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "release_mouse": {
+    "name": "Liberar mouse",
+    "description": "Define la tecla que scrcpy usa para liberar el mouse.",
+    "recommendation": "Alt Izquierdo es comodo para la mayoria.",
+    "risk": "Si eliges una tecla poco practica puede costar salir del modo capturado.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "new_profile": {
+    "name": "Nuevo Perfil",
+    "description": "Crea un perfil v2 desde una base simple.",
+    "recommendation": "Empieza por Gaming o Streaming y ajusta despues.",
+    "risk": "Los nombres duplicados se renombran automaticamente.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "favorite": {
+    "name": "Favorito",
+    "description": "Marca un perfil para identificarlo mas rapido.",
+    "recommendation": "Usalo en tus perfiles principales.",
+    "risk": "No cambia el comando ni la compatibilidad.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "connection": {
+    "name": "Conexion",
+    "description": "Preferencia del perfil para USB o WiFi.",
+    "recommendation": "Auto para la mayoria; WiFi solo tras WiFi Guiado.",
+    "risk": "No conecta por si solo si ADB WiFi no esta preparado.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "wifi_port": {
+    "name": "Puerto WiFi",
+    "description": "Puerto ADB WiFi guardado en el perfil.",
+    "recommendation": "5555 es el valor habitual.",
+    "risk": "Un puerto incorrecto impide conectar por IP.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "hud": {
+    "name": "HUD DaniVex",
+    "description": "Panel flotante con estado, perfil, FPS y metricas.",
+    "recommendation": "Compacto para jugar; expandido para diagnostico rapido.",
+    "risk": "Demasiada transparencia reduce legibilidad.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "extra_args": {
+    "name": "Argumentos extra",
+    "description": "Opciones avanzadas de scrcpy escritas manualmente.",
+    "recommendation": "Usa solo opciones conocidas y compatibles.",
+    "risk": "Un argumento invalido puede impedir que scrcpy abra.",
+    "compatibility": ["Legacy", "Modern"]
+  },
+  "shortcuts": {
+    "name": "Atajos internos",
+    "description": "Combinaciones para acciones rapidas dentro de DaniVex.",
+    "recommendation": "Evita combinaciones reservadas por Windows.",
+    "risk": "Todavia no se registran atajos globales.",
+    "compatibility": ["Legacy", "Modern"]
+  }
+}
