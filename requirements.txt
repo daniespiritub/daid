@@ -1,0 +1,6 @@
+customtkinter==5.2.2
+darkdetect==0.8.0
+packaging>=23,<27
+psutil>=5.9.8,<8
+pyinstaller>=6,<7
+pypresence>=4.3,<5

@@ -1,0 +1,54 @@
+{
+  "schema_version": 4,
+  "advanced_mode": false,
+  "ui": {
+    "theme": "dark",
+    "accent": "#E11D48",
+    "scale": "normal",
+    "animations": true,
+    "visible_sections": [
+      "Inicio",
+      "Conexión",
+      "Pantalla",
+      "Video y Audio",
+      "Controles",
+      "Perfiles",
+      "Optimización",
+      "Apariencia",
+      "Configuración",
+      "Acerca de"
+    ]
+  },
+  "hud": {
+    "enabled": true,
+    "mode": "compact",
+    "position": "top_left",
+    "size": "normal",
+    "opacity": 0.94,
+    "accent": "#E11D48",
+    "metrics": [
+      "profile",
+      "fps",
+      "bitrate",
+      "connection",
+      "battery",
+      "temperature",
+      "model",
+      "android",
+      "session"
+    ]
+  },
+  "discord_rpc": {
+    "enabled": false
+  },
+  "shortcuts": {
+    "release_mouse": "lalt",
+    "toggle_hud": "F8",
+    "fullscreen": "Ctrl+F",
+    "screenshot": "F9",
+    "stop_session": "Ctrl+Alt+S",
+    "restart_adb": "Ctrl+Alt+R",
+    "open_diagnostics": "Ctrl+Alt+D",
+    "quick_profile": "Ctrl+Alt+P"
+  }
+}
