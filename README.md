@@ -2,45 +2,45 @@
 
 # DAiD · Daniel's Artificial Intelligence Dimension
 
-**Gioca il tuo Android sul PC.** DAiD è un programma gratuito per Windows che mostra e controlla il tuo telefono Android sul PC, pensato per giocare a Free Fire con la minore latenza possibile.
+**Juega tu Android en el PC.** DAiD es un programa gratuito para Windows que muestra y controla tu teléfono Android en el PC, pensado para jugar Free Fire con la menor latencia posible.
 
-## ⬇️ Download
+## ⬇️ Descarga
 
-- **Ultima versione:** [DAiD 1.1.0 (Releases)](https://github.com/daniespiritub/daid/releases/latest)
-- Anche su Ko-fi: [ko-fi.com/s/bc137d7f4a](https://ko-fi.com/s/bc137d7f4a)
+- **Última versión:** [DAiD 1.1.0 (Releases)](https://github.com/daniespiritub/daid/releases/latest)
+- También en Ko-fi: [ko-fi.com/s/bc137d7f4a](https://ko-fi.com/s/bc137d7f4a)
 
-Requisiti: da Windows 7 SP1 a Windows 11 a 64 bit e un telefono Android con il debug USB attivo.
+Requisitos: de Windows 7 SP1 a Windows 11 de 64 bits y un teléfono Android con la depuración USB activada.
 
-## ✨ Cosa include
+## ✨ Qué incluye
 
-- Mirroring dello schermo via USB o WiFi, fino a 120 fps in base al telefono, con qualità automatica misurata sul tuo computer.
-- Mappatura tasti di tastiera e mouse pronta per Free Fire: WASD, mira con il mouse, guida dei tasti sopra il gioco (F3) e combinazioni come Ctrl+1.
-- Overlay delle prestazioni, barra flottante durante la partita e cronologia delle partite.
-- Strumenti del telefono: ottimizza il gioco, installa APK, invia file, gestione delle app e console ADB.
-- Modalità fotocamera e schermo virtuale.
-- Microfono del PC dentro il gioco (solo telefoni con root).
-- Interfaccia in italiano, spagnolo, inglese e portoghese.
+- Espejo de pantalla por USB o WiFi, hasta 120 fps según el teléfono, con calidad automática medida en tu PC.
+- Mapeo de teclado y mouse listo para Free Fire: WASD, apuntar con el mouse, guía de teclas sobre el juego (F3) y combinaciones como Ctrl+1.
+- Overlay de rendimiento, barra flotante durante la partida e historial de partidas.
+- Herramientas del teléfono: optimizar el juego, instalar APK, enviar archivos, gestión de apps y consola ADB.
+- Modo cámara y pantalla virtual.
+- Micrófono del PC dentro del juego (solo teléfonos con root).
+- Interfaz en español, inglés, portugués e italiano.
 
-<p align="center"><img src="daid-home.png" width="49%" alt="Home" /> <img src="daid-mappatura.png" width="49%" alt="Mappatura tasti" /></p>
+<p align="center"><img src="daid-inicio.png" width="49%" alt="Inicio" /> <img src="daid-mapeador.png" width="49%" alt="Mapeador de teclas" /></p>
 
-## 🚀 Installazione
+## 🚀 Instalación
 
-1. Scarica `DAiD-Setup.exe` dall'ultima versione e aprilo. Se Windows mostra «Windows ha protetto il PC», premi «Ulteriori informazioni» e poi «Esegui comunque».
-2. Sul telefono attiva le Opzioni sviluppatore e il Debug USB, poi collegalo con il cavo.
-3. Apri DAiD, scegli un profilo e premi **Avvia**.
+1. Descarga `DAiD-Setup.exe` desde la última versión y ábrelo. Si Windows muestra «Windows protegió tu PC», pulsa «Más información» y luego «Ejecutar de todas formas».
+2. En el teléfono activa las Opciones de desarrollador y la Depuración USB, y conéctalo con el cable.
+3. Abre DAiD, elige un perfil y pulsa **Iniciar**.
 
-## 💬 Community e supporto
+## 💬 Comunidad y soporte
 
 - Discord: [discord.gg/AmTUUANzRr](https://discord.gg/AmTUUANzRr)
 - TikTok: [@.mashesp](https://www.tiktok.com/@.mashesp) · YouTube: [@mdanivex](https://www.youtube.com/@mdanivex)
 - Web: [danivex.com](https://danivex.com)
 
-## ☕ Sostieni DAiD
+## ☕ Apoya DAiD
 
-DAiD è gratis. Se ti è utile, puoi offrirmi un caffè su [Ko-fi](https://ko-fi.com/danivex) o direttamente con [PayPal](https://paypal.me/danivex).
+DAiD es gratis. Si te sirve, puedes invitarme un café en [Ko-fi](https://ko-fi.com/danivex) o directamente por [PayPal](https://paypal.me/danivex).
 
 ---
 
-DAiD è un progetto indipendente di danivex. Usa [scrcpy](https://github.com/Genymobile/scrcpy) (licenza Apache 2.0) come motore video, senza modificarlo; i componenti open source inclusi e le loro licenze sono elencati nel file *THIRD-PARTY.md* dell'installazione.
+DAiD es un proyecto independiente de danivex. Usa [scrcpy](https://github.com/Genymobile/scrcpy) (licencia Apache 2.0) como motor de video, sin modificarlo; los componentes de código abierto incluidos y sus licencias se detallan en el archivo *THIRD-PARTY.md* de la instalación.
 
-> Il codice in questo repository è quello storico di *DaniVex Mobilador*, il predecessore di DAiD. DAiD si distribuisce come installer nella sezione Releases.
+> El código de este repositorio es el histórico de *DaniVex Mobilador*, el predecesor de DAiD. DAiD se distribuye como instalador en la sección Releases.
