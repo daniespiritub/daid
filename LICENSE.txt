@@ -1,0 +1,112 @@
+DaiD — Licencia de uso / End-user licence
+Copyright (c) 2026 DANIVEX. Todos los derechos reservados / All rights reserved.
+Versión 1.0 — 10 de diciembre de 2026
+
+======================================================================
+ESPAÑOL
+======================================================================
+
+DaiD (archivo DaiD.exe) es un programa gratuito para Windows que muestra y
+controla un teléfono Android desde el PC. Al instalarlo o usarlo aceptas
+esta licencia. Si no la aceptas, no lo instales.
+
+1. Qué puedes hacer
+   - Instalar y usar DaiD gratis, en tantos PC como quieras, para cualquier
+     fin lícito, también en directos, vídeos o torneos.
+
+2. Qué no puedes hacer
+   - Venderlo, alquilarlo o cobrar por darlo, ni incluirlo en otro producto.
+   - Distribuir versiones modificadas o re-empaquetadas del instalador o del
+     programa. Para compartirlo, comparte el enlace oficial:
+     https://danivex.com/daid o https://github.com/daniespiritub/daid/releases
+   - Quitar o cambiar los avisos de copyright y de licencias.
+   - Usar el nombre DaiD o DaniVex para presentar un producto como oficial.
+   Lo anterior no limita lo que la ley te permite hacer siempre (por ejemplo,
+   el art. 64-quater de la Ley italiana 633/1941 y el art. 6 de la Directiva
+   2009/24/CE sobre interoperabilidad).
+
+3. Componentes de terceros
+   DaiD incluye componentes de terceros (scrcpy, ADB, FFmpeg, SDL, libusb,
+   Python y otros) que se rigen por sus propias licencias, listadas en
+   THIRD-PARTY-NOTICES.md y en la carpeta LICENSES. Esta licencia no limita
+   los derechos que esas licencias te dan. En particular, puedes sustituir
+   las bibliotecas FFmpeg y libusb (LGPL-2.1) por versiones modificadas.
+
+4. Sin afiliación con juegos ni marcas
+   DaiD no está afiliado, patrocinado ni aprobado por Garena, Free Fire,
+   Google, Android ni ningún fabricante. Las marcas citadas pertenecen a sus
+   titulares. Usar mapeo de teclado y ratón, macros o micrófono virtual en un
+   juego puede ir contra las condiciones de ese juego: revisa sus normas. Tú
+   decides cómo usar DaiD y respondes de ello.
+
+5. Datos
+   DaiD guarda sus ajustes, registros e historial solo en tu PC
+   (%LOCALAPPDATA%\DAiD). No envía telemetría. Para buscar actualizaciones
+   consulta GitHub (se puede desactivar en "Acerca de"); los enlaces externos
+   solo se abren si los pulsas.
+
+6. Garantía y responsabilidad
+   DaiD se ofrece gratis y "tal cual", sin garantías. Los cambios en el
+   teléfono (resolución, ADB por WiFi, ajustes) los haces bajo tu
+   responsabilidad. En la medida permitida por la ley, el autor no responde
+   de daños indirectos ni de pérdidas de datos. Nada de esto limita la
+   responsabilidad por dolo o culpa grave (art. 1229 del Código Civil
+   italiano) ni tus derechos como consumidor.
+
+7. Ley aplicable
+   Ley italiana, sin perjuicio de las normas imperativas de tu país de
+   residencia. Esta licencia puede actualizarse con nuevas versiones de DaiD.
+
+======================================================================
+ENGLISH
+======================================================================
+
+DaiD (file DaiD.exe) is a free Windows program to view and control an
+Android phone from a PC. By installing or using it you accept this licence.
+If you do not accept it, do not install it.
+
+1. You may
+   - Install and use DaiD free of charge, on as many PCs as you like, for any
+     lawful purpose, including streams, videos and tournaments.
+
+2. You may not
+   - Sell, rent or charge for it, or bundle it into another product.
+   - Distribute modified or repackaged versions of the installer or program.
+     To share it, share the official link:
+     https://danivex.com/daid or https://github.com/daniespiritub/daid/releases
+   - Remove or alter copyright and licence notices.
+   - Use the DaiD or DaniVex names to present a product as official.
+   This does not restrict what the law always allows you to do (for example
+   art. 64-quater of Italian Law 633/1941 and art. 6 of Directive 2009/24/EC
+   on interoperability).
+
+3. Third-party components
+   DaiD includes third-party components (scrcpy, ADB, FFmpeg, SDL, libusb,
+   Python and others) governed by their own licences, listed in
+   THIRD-PARTY-NOTICES.md and the LICENSES folder. This licence does not
+   restrict the rights those licences grant you. In particular, you may
+   replace the FFmpeg and libusb libraries (LGPL-2.1) with modified versions.
+
+4. No affiliation with games or brands
+   DaiD is not affiliated with, sponsored or endorsed by Garena, Free Fire,
+   Google, Android or any manufacturer. Trademarks belong to their owners.
+   Keyboard/mouse mapping, macros or a virtual microphone in a game may break
+   that game's rules: check them. You decide how you use DaiD and are
+   responsible for it.
+
+5. Data
+   DaiD keeps its settings, logs and history only on your PC
+   (%LOCALAPPDATA%\DAiD). It sends no telemetry. It checks GitHub for updates
+   (can be switched off in "About"); external links open only if you click
+   them.
+
+6. Warranty and liability
+   DaiD is free and provided "as is", without warranties. Changes made to the
+   phone (resolution, ADB over WiFi, settings) are your responsibility. To the
+   extent allowed by law, the author is not liable for indirect damage or
+   data loss. Nothing here limits liability for wilful misconduct or gross
+   negligence (art. 1229 Italian Civil Code) or your consumer rights.
+
+7. Governing law
+   Italian law, without prejudice to the mandatory rules of your country of
+   residence. This licence may be updated with new versions of DaiD.
