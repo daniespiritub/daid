@@ -41,6 +41,6 @@ DAiD es gratis. Si te sirve, puedes invitarme un café en [Ko-fi](https://ko-fi.
 
 ---
 
-DAiD es un proyecto independiente de danivex. Usa [scrcpy](https://github.com/Genymobile/scrcpy) (licencia Apache 2.0) como motor de video, sin modificarlo; los componentes de código abierto incluidos y sus licencias se detallan en el archivo *THIRD-PARTY.md* de la instalación.
+DAiD es un proyecto independiente de danivex. Usa [scrcpy](https://github.com/Genymobile/scrcpy) (licencia Apache 2.0) como motor de video, sin modificarlo; los componentes de código abierto incluidos y sus licencias se detallan en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) y, para el programa instalado, en el archivo `THIRD-PARTY-NOTICES.md` de su carpeta. Licencia de uso: [LICENSE.txt](LICENSE.txt).
 
 > El código de este repositorio es el histórico de *DaniVex Mobilador*, el predecesor de DAiD. DAiD se distribuye como instalador en la sección Releases.
