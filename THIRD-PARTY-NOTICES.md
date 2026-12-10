@@ -42,7 +42,7 @@ PyPI under their own licences when you build.
 | FFmpeg (`avcodec-61`, `avformat-61`, `avutil-59`, `swresample-5`) | 7.0.1, LGPL build | LGPL-2.1-or-later | `LICENSES/third-party/LGPL-2.1.txt`, `FFmpeg-LICENSE.md` | https://ffmpeg.org/releases/ffmpeg-7.0.1.tar.xz (SHA-256 `bce9eeb0f17ef8982390b1f37711a61b4290dc8c2a0c1a37b5857e85bfb0e4ff`); build recipe: https://github.com/Genymobile/scrcpy/blob/v2.5/app/deps/ffmpeg.sh |
 | SDL2 (`SDL2.dll`) — © Sam Lantinga | 2.30.4 | Zlib | `LICENSES/third-party/SDL2-Zlib.txt` | https://github.com/libsdl-org/SDL/releases/tag/release-2.30.4 |
 | libusb (`libusb-1.0.dll`) | 1.0.27 | LGPL-2.1-or-later | `LICENSES/third-party/LGPL-2.1.txt`, `libusb-AUTHORS.txt` | https://github.com/libusb/libusb/archive/refs/tags/v1.0.27.tar.gz (SHA-256 `e8f18a7a36ecbb11fb820bd71540350d8f61bcd9db0d2e8c18a6fb80b214a3de`) |
-| Android SDK Platform-Tools (`adb`, `fastboot`, `sqlite3`, `mke2fs`, `make_f2fs`, `etc1tool`, `hprof-conv`, `libwinpthread-1.dll`) | 35.0.0 | Android Software Development Kit License Agreement; Apache-2.0, BSD, public domain (SQLite) and others for the open-source parts | `resources/legacy/platform-tools/NOTICE.txt` | https://developer.android.com/tools/releases/platform-tools |
+| `adb.exe`, `AdbWinApi.dll`, `AdbWinUsbApi.dll` (Android SDK Platform-Tools; the other platform-tools programs are not included) | 35.0.0 | Android Software Development Kit License Agreement (binaries); Apache-2.0 and others for the open-source parts | `resources/legacy/platform-tools/NOTICE.txt` | https://developer.android.com/tools/releases/platform-tools |
 
 ## LGPL source offer
 
