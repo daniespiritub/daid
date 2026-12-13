@@ -39,6 +39,8 @@ Requisitos: de Windows 7 SP1 a Windows 11 de 64 bits y un teléfono Android con 
 
 DAiD es gratis. Si te sirve, puedes invitarme un café en [Ko-fi](https://ko-fi.com/danivex) o directamente por [PayPal](https://paypal.me/danivex).
 
+Si DAiD te es útil, dale una ⭐ a este repositorio: es gratis y ayuda a que más gente lo encuentre. Es una petición, no una condición.
+
 ---
 
 DAiD es un proyecto independiente de danivex. Usa [scrcpy](https://github.com/Genymobile/scrcpy) (licencia Apache 2.0) como motor de video, sin modificarlo; los componentes de código abierto incluidos y sus licencias se detallan en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) y, para el programa instalado, en el archivo `THIRD-PARTY-NOTICES.md` de su carpeta. Licencia de uso: [LICENSE.txt](LICENSE.txt).
